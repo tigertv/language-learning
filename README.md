@@ -497,6 +497,7 @@ https://8020japanese.com/japanese-sentence-structure/
 https://pomax.github.io/nrGrammar/  
 https://www.tofugu.com/japanese/  
 https://www.tofugu.com/japanese/goroawase-japanese-numbers-wordplay/  
+https://www.nihongotojapan.com/en
 
 ### Characters
 
