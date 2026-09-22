@@ -135,6 +135,7 @@ http://www.languagedaily.com/learn-german/vocabulary
 https://en.wiktionary.org/wiki/Appendix:Germanic_Swadesh_lists  
 https://en.wiktionary.org/wiki/Appendix:German_Swadesh_list  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#German  
+https://heyfuego.com/words/german  
 
 
 ## Danish
@@ -295,6 +296,7 @@ https://en.wiktionary.org/wiki/Appendix:Spanish_Swadesh_list
 https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists  
 https://es.wikipedia.org/wiki/Lista_Swadesh  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#Spanish  
+https://heyfuego.com/words/spanish  
 
 ## Italian
 
@@ -339,6 +341,7 @@ https://en.wiktionary.org/wiki/Appendix:Italian_Swadesh_list
 https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists  
 https://it.wikipedia.org/wiki/Lista_di_Swadesh  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#Italian  
+https://heyfuego.com/words/italian  
 
 
 ## French
@@ -389,6 +392,7 @@ https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists
 https://fr.wikipedia.org/wiki/Liste_Swadesh  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#French  
 https://fr.wiktionary.org/wiki/Wiktionnaire:Listes_de_fr%C3%A9quence#Fran%C3%A7ais  
+https://heyfuego.com/words/french  
 
 
 ## Portuguese
@@ -421,6 +425,7 @@ https://en.wiktionary.org/wiki/Appendix:Portuguese_Swadesh_list
 https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists  
 https://pt.wikipedia.org/wiki/Lista_de_Swadesh  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#Portuguese  
+https://heyfuego.com/words/portuguese  
 
 
 ## Turkish 
