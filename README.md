@@ -389,6 +389,8 @@ https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists
 https://fr.wikipedia.org/wiki/Liste_Swadesh  
 https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#French  
 https://fr.wiktionary.org/wiki/Wiktionnaire:Listes_de_fr%C3%A9quence#Fran%C3%A7ais  
+https://apps.apple.com/app/id6793255945  
+https://play.google.com/store/apps/details?id=com.briovocab.googleplay.app  
 
 
 ## Portuguese
