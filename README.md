@@ -73,6 +73,10 @@ https://en.wikibooks.org/wiki/Main_Page
 https://forvo.com/  
 https://rhinospike.com/  
 
+### Reading
+
+https://jlptread.com/articles   
+
 ### Vocabulary
 
 https://en.wiktionary.org/wiki/Category:Swadesh_lists_by_language  
